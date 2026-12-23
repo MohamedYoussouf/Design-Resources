@@ -28,6 +28,7 @@ Website | Description
 [Figma Resources](https://www.figmabox.com/) | A curated Figma resources, UI kits, templates & freebies to save you time and speed up your workflow
 [UI Space](https://uispace.net/) | Free PSD, AI, Fonts and more
 [CodeMyUI](https://codemyui.com) | Handpicked collection of web design & UI inspiration with code snippets.
+[PixelArtHive](https://pixelarthive.com/) | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
 [Hero Patterns](https://www.heropatterns.com/) | A collection of repeatable SVG background patterns for you to use on your web projects.
 [Free Photoshop Templates](https://gitu.net/en/) | Free PSD and Adobe Xd templates.
 [Free Sketch App Resources](https://sketchfav.com/en/) | Free high quality icons, mockups and UI kits for Sketch App.
